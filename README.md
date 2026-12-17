@@ -47,12 +47,12 @@ Total: **3,791** lines of code across **28** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-17 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-17 | 1 | 1 | 0 | 0 | 2 | 1 |
-| last180d | 2026-06-19 | 1 | 3 | 0 | 1 | 3 | 3 |
-| 360d | 2025-12-21 | 9 | 14 | 0 | 3 | 7 | 23 |
-| last720d | 2024-12-26 | 29 | 45 | 2 | 27 | 21 | 62 |
+| 30d | 2026-11-17 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-18 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-09-18 | 1 | 1 | 0 | 0 | 2 | 1 |
+| last180d | 2026-06-20 | 1 | 3 | 0 | 1 | 3 | 3 |
+| 360d | 2025-12-22 | 9 | 14 | 0 | 3 | 7 | 23 |
+| last720d | 2024-12-27 | 29 | 45 | 2 | 27 | 21 | 62 |
 
 ## Release assets
 
@@ -65,6 +65,21 @@ Total: **3,791** lines of code across **28** files in the top 5 languages.
 | [nom_3.3.3_linux_arm64.tar.gz](https://github.com/guyfedwards/nom/releases/download/v3.3.3/nom_3.3.3_linux_arm64.tar.gz) | 6.7 MiB | `native/linux/arm64` |
 | [nom_3.3.3_windows_amd64.tar.gz](https://github.com/guyfedwards/nom/releases/download/v3.3.3/nom_3.3.3_windows_amd64.tar.gz) | 7.4 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **30** distros on [repology.org](https://repology.org/project/nom). **4** are ✅ on the latest upstream release, **25** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.1.5` | ⚠️ outdated |
+| Debian 14 | `0.1.5` | ⚠️ outdated |
+| Debian 13 | `0.1.5` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.1.5` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.1.5` | ⚠️ outdated |
+| Homebrew | `3.3.3` | ✅ latest |
+| Nix unstable | `3.3.3` | ✅ latest |
+| Alpine edge | `2.8.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for nom lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `nom` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -74,4 +89,4 @@ Install metadata for nom lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:04:41Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T06:59:30Z._
