@@ -1,5 +1,5 @@
-- repo: ubuntu_26_10
-  subrepo: stonking/universe
+- repo: debian_unstable
+  subrepo: sid/main
   srcname: nom
   binnames:
     - nom
@@ -10,22 +10,9 @@
   maintainers:
     - holger@debian.org
   categories:
-    - universe/misc
-- repo: ubuntu_27_04
-  subrepo: tenacious/universe
-  srcname: nom
-  binnames:
-    - nom
-  visiblename: nom
-  version: 0.1.5
-  origversion: 0.1.5-7
-  status: outdated
-  maintainers:
-    - holger@debian.org
-  categories:
-    - universe/misc
-- repo: raspbian_testing
-  subrepo: main
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: nom
   binnames:
     - nom
@@ -126,32 +113,6 @@
     - holger@debian.org
   categories:
     - misc
-- repo: debian_unstable
-  subrepo: sid/main
-  srcname: nom
-  binnames:
-    - nom
-  visiblename: nom
-  version: 0.1.5
-  origversion: 0.1.5-7
-  status: outdated
-  maintainers:
-    - holger@debian.org
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: nom
-  binnames:
-    - nom
-  visiblename: nom
-  version: 0.1.5
-  origversion: 0.1.5-7
-  status: outdated
-  maintainers:
-    - holger@debian.org
-  categories:
-    - misc
 - repo: homebrew
   srcname: nom
   visiblename: nom
@@ -237,6 +198,18 @@
     - mail@beyermatthias.de
   licenses:
     - GPL-3.0-only
+- repo: nix_stable_26_11
+  srcname: nom
+  visiblename: nom
+  version: 3.3.3
+  origversion: null
+  status: newest
+  summary: RSS reader for the terminal
+  maintainers:
+    - nadir-ishiguro@github
+    - mail@beyermatthias.de
+  licenses:
+    - GPL-3.0-only
 - repo: nix_unstable
   srcname: nom
   visiblename: nom
@@ -301,6 +274,19 @@
     - holger@debian.org
   categories:
     - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: nom
+  binnames:
+    - nom
+  visiblename: nom
+  version: 0.1.5
+  origversion: 0.1.5-7
+  status: outdated
+  maintainers:
+    - holger@debian.org
+  categories:
+    - misc
 - repo: ubuntu_24_04
   subrepo: noble/universe
   srcname: nom
@@ -342,6 +328,32 @@
     - universe/misc
 - repo: ubuntu_26_04
   subrepo: resolute/universe
+  srcname: nom
+  binnames:
+    - nom
+  visiblename: nom
+  version: 0.1.5
+  origversion: 0.1.5-7
+  status: outdated
+  maintainers:
+    - holger@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_26_10
+  subrepo: stonking/universe
+  srcname: nom
+  binnames:
+    - nom
+  visiblename: nom
+  version: 0.1.5
+  origversion: 0.1.5-7
+  status: outdated
+  maintainers:
+    - holger@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_27_04
+  subrepo: tenacious/universe
   srcname: nom
   binnames:
     - nom
